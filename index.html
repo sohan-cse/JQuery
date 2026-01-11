@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <title>JQuery Demo</title>
+</head>
+
+<body>
+    <h1 id="hd1">Welcome to JQuery Demo</h1>
+    <h2 class="h2">jQuery is working!</h2>
+    <h3 class="h3">Click the alert to see jQuery in action.</h3>
+    <p id="para"> This is a simple HTML page to demonstrate jQuery functionality. </p>
+   <script>
+     //$(document).ready(function(){ alert("Hello, JQuery is working!"); });
+     $(function(){alert("This is a shorthand for document ready in JQuery!");});
+     $("#hd1").css("color","blue");
+     $(".h2,.h3").css("color","green");
+     $("#para").css({"font-size":"20px","color":"red"});
+     $(function(){
+        $("#para").dblclick(function(){
+            $(this).hide();
+        });
+     })
+   </script>
+</body>
+
+</html>
