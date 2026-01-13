@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <title>JQuery Demo 1</title>
+</head>
+
+<body>
+    
+   <script>
+     //$(document).ready(function(){ alert("Hello, JQuery is working!"); });
+     $(function(){
+        $("#btn").click(function(){
+            $("#hd1").hide();
+        });
+        // $("#btn").dblclick(function(){
+        //     $("#hd1").show();
+        // });
+        // // $("#btn").dblclick(function(){
+        // //     $("#div1").css("background-color","blue");
+        // // });
+        // $("#div1").mouseenter(function(){
+        //     $(this).css("background-color","black");
+        // })
+
+        // $("#div1").mouseleave(function(){
+        //     $(this).css("background-color","green");
+        // })
+        // $("#div1").click(function(){
+        //     $(this).css("background-color","yellow");
+        // });
+        // $("#div1").hover(function(){
+        //     $(this).css("background-color","pink");
+        // });
+        // $("#div1").hover(
+        //     function(){
+        //         $(this).css("background-color","pink");
+        //     },
+        //     function(){
+        //         $(this).css("background-color","orange");
+        //     }
+        // );
+        // $("#div1").mousemove(function(){
+        //     $(this).css("background-color","purple");
+        // });
+        // $("#div1").mouseout(function(){
+        //     $(this).css("background-color","cyan");
+        // });
+        // 
+        
+
+        $("#div1").on(
+            {
+                mouseenter: function(){
+                    $(this).css("background-color","black");
+                },
+                mouseleave: function(){
+                    $(this).css("background-color","green");
+                },
+                click: function(){
+                    $(this).css("background-color","yellow");
+                }
+            }
+        );
+     });
+     
+   </script>
+   <h1 id="hd1">Welcome to JQuery Demo</h1>
+    <br>
+    <br>
+    <input id="btn" type="button" value="Click Me"/>
+    <br>
+    <br>
+    <div id="div1" style="width: 200px; height: 200px; background-color: red;"></div>
+</body>
+
+</html>
